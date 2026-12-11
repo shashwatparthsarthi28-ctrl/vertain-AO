@@ -433,6 +433,7 @@ class Broker {
 
 const brokers = [
   Broker('IQOption', Color(0xFFF59E0B)),
+  Broker('Quotex', Color(0xFF29B6F6)),
   Broker('Binary/Deriv', Color(0xFFFF4D6D)),
   Broker('Alpari', Color(0xFF00E676)),
   Broker('GCOption', Color(0xFFB388FF)),
@@ -727,7 +728,7 @@ class _LoginPageState extends State<LoginPage> {
                   const SizedBox(height: 18),
                   const Center(
                     child: Text(
-                      'UI preview  •  credentials are not stored or sent anywhere',
+                      'Developed by harddeveloper16',
                       textAlign: TextAlign.center,
                       style: TextStyle(color: C.dim, fontSize: 11),
                     ),
